@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Sample Laptop",
+    "price": 599.99,
+    "description": "A solid entry-level laptop for everyday tasks.",
+    "imageUrl": ""
+  },
+  {
+    "id": 2,
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "description": "Ergonomic wireless mouse with long battery life.",
+    "imageUrl": ""
+  },
+  {
+    "id": 1755196700330,
+    "name": "Mobile",
+    "price": 15000,
+    "description": "This is the best phone.",
+    "imageUrl": "https://thumbs.dreamstime.com/b/brand-new-realistic-mobile-phone-black-smartphone-apple-iphone-vector-eps-100341904.jpg"
+  },
+  {
+    "id": 1755198276180,
+    "name": "cigratte",
+    "price": 15,
+    "description": "Tobacco causes painful death",
+    "imageUrl": ""
+  }
+]
